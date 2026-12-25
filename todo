@@ -1,0 +1,20 @@
+1. Close the subtle log bug (Most important)
+Right now, if you highlight a word and press BackSpace, Delete, or type over it, _replay_and_verify_log() only deletes one character. Recording selection ranges (sel.first / sel.last) on keypress/delete—or disabling text selection deletion—keeps the .inkt replay 100% faithful to what's on screen.
+
+2. A Startup Project Picker
+Instead of immediately opening first_draft.inkt when you launch the app, a tiny modal asking "New Project" or "Open Existing .inkt" makes managing multiple drafts cleaner and prevents accidental writes into a default file.
+
+3. A Standalone Replay Viewer (or "Play Session" button)
+Since .inkt already stores dt_ms for every keystroke, adding a Play Replay (2x / 5x / 10x) option lets you (or an editor/contest judge) actually watch the draft get typed out—like asciinema for novels.
+
+4. Session Summary & PDF Certificate Export
+Once you want to hand a draft to someone else:
+
+Export a clean .pdf (A5/A4/Trade, Courier New 12pt) with a final audit page showing total words, active writing time, sessions, deletions, blocked copy/paste attempts, and the SHA-256 hash of the .inkt file.
+
+Optionally include a simple clock anomaly check (flagging if unix_ms jumps backward between events).
+
+5. Focus / Typewriter Comfort
+A subtle dark mode toggle (for late-night drafting).
+
+A daily word target counter right next to the live word count.
