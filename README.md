@@ -28,3 +28,9 @@ Grab a standalone 64-bit build from **Releases** (when published), or run direct
 
 ```bash
 python main.py
+```
+
+## Notes
+1. it may be somwewhat ironic but I AI coded this tool because I don't know how to code
+2. This readme is mostly handwritten with some AI improvements
+3. Inktape may be flagged as malware on some devices (false positive), If you don't trust it you can build Inktape into an executable yourself with PyInstaller or equivalents by bundling `main.py` into `Inktape`
