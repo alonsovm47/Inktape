@@ -4,14 +4,14 @@
 A minimalist, free, and open-source word processor to combat the AI slop epidemic and the author crisis.
 
 ## The Problem
-In this age of generative AI, authors get accused of using LLMs to write their novels—and are treated as guilty until proven innocent. A single unfounded accusation can damage a career, or worse, ruin it altogether. Editors and publishing houses rely on unreliable "AI prose detectors," and hard-won artisanal manuscripts end up falsely flagged as AI-generated, costing authors (especially debut writers) book deals.
+In this age of generative AI, authors get accused of using LLMs to write their novels, and are treated as guilty until proven innocent. A single unfounded accusation can damage a career, or worse, ruin it altogether. Editors and publishing houses rely on unreliable "AI prose detectors," and hard-won artisanal manuscripts end up falsely flagged as AI-generated, costing authors (especially debut writers) book deals.
 
-To fight back, writers are routinely told to "keep receipts"—notebooks, outlines, handwritten pages. In practice, those rarely prove you drafted the manuscript itself.
+To fight back, writers are routinely told to "keep receipts", notebooks, outlines, handwritten pages. In practice, those rarely prove you drafted the manuscript itself.
 
 Many authors have jokingly argued they would need to livestream their writing sessions just to prove they wrote their drafts. That joke is the core insight.
 
 ## My Solution
-I wanted to do something about it, so I built Inktape. It records your writing sessions in a lightweight text ledger (no MP4 bloat, no wasted disk space) where every keystroke carries a timestamp and is cryptographically chained, so the file can be audited and analyzed statistically. On top of that, copy, cut, and paste are blocked—the only way text enters the `.inkt` file is by typing it manually.
+I wanted to do something about it, so I built Inktape. It records your writing sessions in a lightweight text ledger (no MP4 bloat, no wasted disk space) where every keystroke carries a timestamp and is cryptographically chained, so the file can be audited and analyzed statistically. On top of that, copy, cut, and paste are blocked, the only way text enters the `.inkt` file is by typing it manually.
 
 ## Features
 
